@@ -1,0 +1,12 @@
+{
+  "n_users": 1123766,
+  "n_items": 212915,
+  "user_item_nnz": 1713172,
+  "item_similarity_nnz": 4775853,
+  "event_weights": {
+    "view": 1,
+    "addtocart": 3,
+    "transaction": 5
+  },
+  "top_k": 100
+}

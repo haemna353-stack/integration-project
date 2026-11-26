@@ -1,0 +1,29 @@
+{
+  "name": "shopsense-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ShopSense AI - E-commerce platform with hybrid recommendation system",
+  "scripts": {
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:recommender": "docker-compose up recommender",
+    "build:web": "npm run build --workspace=apps/web",
+    "build:recommender": "docker build -t shopsense-recommender ./apps/recommender",
+    "lint:web": "npm run lint --workspace=apps/web",
+    "lint:recommender": "docker run --rm shopsense-recommender ruff check .",
+    "typecheck:web": "npm run typecheck --workspace=apps/web",
+    "test:web": "npm run test --workspace=apps/web",
+    "test:recommender": "docker run --rm shopsense-recommender pytest",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f",
+    "clean": "rm -rf node_modules apps/web/node_modules apps/web/.next"
+  },
+  "workspaces": [
+    "apps/*"
+  ],
+  "devDependencies": {},
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "packageManager": "npm@10.8.0"
+}

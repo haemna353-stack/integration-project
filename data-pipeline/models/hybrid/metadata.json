@@ -1,0 +1,8 @@
+{
+  "alpha": 0.0,
+  "popular_k": 50,
+  "category_k": 10,
+  "calibration_k": 10,
+  "val_users": 21,
+  "val_frac": 0.2
+}

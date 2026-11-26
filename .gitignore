@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+apps/web/node_modules/
+apps/recommender/venv/
+apps/recommender/__pycache__/
+apps/recommender/.pytest_cache/
+
+# Build outputs
+apps/web/.next/
+apps/web/out/
+apps/web/*.tsbuildinfo
+apps/web/tsconfig.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.*.local
+apps/web/.env
+apps/web/.env.local
+apps/recommender/.env
+apps/recommender/.env.local
+
+# Logs
+*.log
+apps/recommender/server.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage/
+.nyc_output/
+
+# Docker
+docker-compose.override.yml
+
+# Supabase
+supabase/.branches
+supabase/.temp
+supabase/.env.keys

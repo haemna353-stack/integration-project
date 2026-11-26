@@ -1,0 +1,12 @@
+{
+  "n_items": 185246,
+  "n_features": 7251,
+  "nnz": 18524600,
+  "avg_nnz_per_row": 100.0,
+  "top_k": 100,
+  "max_features": 10000,
+  "ngram_range": [
+    1,
+    2
+  ]
+}

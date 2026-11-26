@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Electronics",
+    "description": "Smartphones, laptops, tablets, and electronic accessories"
+  },
+  {
+    "name": "Clothing",
+    "description": "Men's, women's, and children's fashion"
+  },
+  {
+    "name": "Home & Garden",
+    "description": "Furniture, decor, kitchenware, and gardening supplies"
+  },
+  {
+    "name": "Sports & Outdoors",
+    "description": "Fitness equipment, outdoor gear, and sportswear"
+  },
+  {
+    "name": "Beauty & Personal Care",
+    "description": "Skincare, makeup, haircare, and wellness products"
+  },
+  {
+    "name": "Books & Media",
+    "description": "Books, e-books, movies, music, and games"
+  },
+  {
+    "name": "Toys & Games",
+    "description": "Children's toys, board games, puzzles, and collectibles"
+  },
+  {
+    "name": "Automotive",
+    "description": "Car accessories, tools, and maintenance products"
+  },
+  {
+    "name": "Health & Wellness",
+    "description": "Supplements, medical devices, and fitness trackers"
+  },
+  {
+    "name": "Pet Supplies",
+    "description": "Food, toys, and accessories for pets"
+  },
+  {
+    "name": "Office & Stationery",
+    "description": "Office supplies, furniture, and stationery"
+  },
+  {
+    "name": "Food & Beverages",
+    "description": "Gourmet foods, snacks, beverages, and pantry staples"
+  }
+]

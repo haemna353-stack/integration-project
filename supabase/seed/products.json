@@ -1,0 +1,530 @@
+[
+  {
+    "category": "Electronics",
+    "name": "iPhone 15 Pro Max",
+    "description": "Apple's flagship smartphone with A17 Pro chip, 6.7-inch Super Retina XDR display, titanium design, and advanced triple-camera system with 5x optical zoom.",
+    "price": 1199.99,
+    "image_url": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800",
+    "stock": 25
+  },
+  {
+    "category": "Electronics",
+    "name": "Samsung Galaxy S24 Ultra",
+    "description": "Samsung's premium Android phone with Snapdragon 8 Gen 3, 6.8-inch Dynamic AMOLED 2X, 200MP camera, and built-in S Pen.",
+    "price": 1299.99,
+    "image_url": "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=800",
+    "stock": 30
+  },
+  {
+    "category": "Electronics",
+    "name": "MacBook Pro 16\" M3 Max",
+    "description": "Professional laptop with M3 Max chip, 16.2-inch Liquid Retina XDR display, up to 128GB unified memory, and 22-hour battery life.",
+    "price": 3499.99,
+    "image_url": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800",
+    "stock": 10
+  },
+  {
+    "category": "Electronics",
+    "name": "Dell XPS 15",
+    "description": "Premium Windows laptop with Intel Core i9, 15.6-inch 3.5K OLED display, NVIDIA RTX 4070, and precision craftsmanship.",
+    "price": 2399.99,
+    "image_url": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=800",
+    "stock": 15
+  },
+  {
+    "category": "Electronics",
+    "name": "iPad Pro 12.9\" M2",
+    "description": "Tablet with M2 chip, 12.9-inch Liquid Retina XDR display, ProMotion 120Hz, and support for Apple Pencil 2 and Magic Keyboard.",
+    "price": 1099.99,
+    "image_url": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800",
+    "stock": 20
+  },
+  {
+    "category": "Electronics",
+    "name": "Sony WH-1000XM5 Headphones",
+    "description": "Industry-leading noise canceling wireless headphones with 30-hour battery, multipoint connection, and exceptional sound quality.",
+    "price": 399.99,
+    "image_url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800",
+    "stock": 50
+  },
+  {
+    "category": "Electronics",
+    "name": "Apple Watch Series 9",
+    "description": "Smartwatch with S9 SiP, Always-On Retina display, double tap gesture, advanced health sensors, and 18-hour battery life.",
+    "price": 399.99,
+    "image_url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800",
+    "stock": 40
+  },
+  {
+    "category": "Electronics",
+    "name": "LG C3 65\" OLED TV",
+    "description": "4K OLED TV with α9 AI Processor Gen6, Dolby Vision, 120Hz refresh rate, HDMI 2.1, and webOS smart platform.",
+    "price": 1799.99,
+    "image_url": "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=800",
+    "stock": 8
+  },
+  {
+    "category": "Electronics",
+    "name": "Nintendo Switch OLED",
+    "description": "Handheld/TV gaming console with 7-inch OLED screen, 64GB storage, enhanced audio, and adjustable stand.",
+    "price": 349.99,
+    "image_url": "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=800",
+    "stock": 35
+  },
+  {
+    "category": "Electronics",
+    "name": "DJI Mini 4 Pro Drone",
+    "description": "Ultra-lightweight drone with 4K/60fps HDR video, omnidirectional obstacle sensing, 34-min flight time, and 20km range.",
+    "price": 759.99,
+    "image_url": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=800",
+    "stock": 12
+  },
+  {
+    "category": "Clothing",
+    "name": "Levi's 501 Original Fit Jeans",
+    "description": "Classic straight-leg jeans with button fly, 100% cotton denim, and timeless five-pocket styling.",
+    "price": 69.99,
+    "image_url": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=800",
+    "stock": 100
+  },
+  {
+    "category": "Clothing",
+    "name": "Patagonia Better Sweater Fleece Jacket",
+    "description": "Midweight 100% recycled polyester fleece jacket with sweater-knit face, fleece interior, and fair trade certified.",
+    "price": 149.99,
+    "image_url": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=800",
+    "stock": 60
+  },
+  {
+    "category": "Clothing",
+    "name": "Uniqlo Supima Cotton T-Shirt",
+    "description": "Premium Supima cotton crew neck t-shirt, extra-long staple fibers for softness and durability, multiple colors.",
+    "price": 19.99,
+    "image_url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800",
+    "stock": 200
+  },
+  {
+    "category": "Clothing",
+    "name": "Arc'teryx Beta AR Jacket",
+    "description": "Technical Gore-Tex Pro shell jacket for alpine climbing, helmet-compatible StormHood, WaterTight zippers.",
+    "price": 599.99,
+    "image_url": "https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?w=800",
+    "stock": 15
+  },
+  {
+    "category": "Clothing",
+    "name": "Everlane The Italian Wool Blazer",
+    "description": "Modern fit blazer made from 100% Italian wool, half-lined, notch lapel, two-button closure, functional cuff buttons.",
+    "price": 198.00,
+    "image_url": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=800",
+    "stock": 25
+  },
+  {
+    "category": "Clothing",
+    "name": "Allbirds Wool Runners",
+    "description": "Comfortable merino wool sneakers with SweetFoam sole, machine washable, carbon neutral, multiple colors.",
+    "price": 98.00,
+    "image_url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800",
+    "stock": 80
+  },
+  {
+    "category": "Clothing",
+    "name": "Ralph Lauren Classic Fit Polo",
+    "description": "Iconic cotton mesh polo shirt with embroidered pony logo, ribbed collar and cuffs, classic fit.",
+    "price": 99.99,
+    "image_url": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=800",
+    "stock": 75
+  },
+  {
+    "category": "Clothing",
+    "name": "Lululemon Align High-Rise Pant",
+    "description": "Buttery-soft Nulu fabric yoga pants with high-rise waist, 25\" inseam, four-way stretch, and hidden waistband pocket.",
+    "price": 98.00,
+    "image_url": "https://images.unsplash.com/photo-1506619216599-9d16d68e0b8f?w=800",
+    "stock": 90
+  },
+  {
+    "category": "Clothing",
+    "name": "Carhartt Duck Detroit Jacket",
+    "description": "Durable 12oz cotton duck canvas jacket with blanket lining, corduroy collar, snap-front closure, multiple pockets.",
+    "price": 139.99,
+    "image_url": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800",
+    "stock": 40
+  },
+  {
+    "category": "Clothing",
+    "name": "Veja V-10 Leather Sneakers",
+    "description": "Sustainable leather sneakers with wild rubber sole, organic cotton lining, made in Brazil with fair trade materials.",
+    "price": 150.00,
+    "image_url": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800",
+    "stock": 35
+  },
+  {
+    "category": "Home & Garden",
+    "name": "Dyson V15 Detect Cordless Vacuum",
+    "description": "Powerful cordless vacuum with laser dust detection, LCD screen showing particle count, 60-min runtime, HEPA filtration.",
+    "price": 749.99,
+    "image_url": "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800",
+    "stock": 20
+  },
+  {
+    "category": "Home & Garden",
+    "name": "Le Creuset Enameled Cast Iron Dutch Oven",
+    "description": "5.5-quart round Dutch oven with tight-fitting lid, superior heat distribution, colorful enamel finish, lifetime warranty.",
+    "price": 379.99,
+    "image_url": "https://images.unsplash.com/photo-1584990347870-8d1a6e8b6e8e?w=800",
+    "stock": 15
+  },
+  {
+    "category": "Home & Garden",
+    "name": "Herman Miller Aeron Chair",
+    "description": "Ergonomic office chair with PostureFit SL, 8Z Pellicle mesh, adjustable arms, and 12-year warranty. Size B.",
+    "price": 1495.00,
+    "image_url": "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=800",
+    "stock": 5
+  },
+  {
+    "category": "Home & Garden",
+    "name": "Nest Learning Thermostat 3rd Gen",
+    "description": "Smart thermostat that learns your schedule, controllable via app, energy history reports, works with Alexa/Google Assistant.",
+    "price": 249.99,
+    "image_url": "https://images.unsplash.com/photo-1558002038-1055907df827?w=800",
+    "stock": 30
+  },
+  {
+    "category": "Home & Garden",
+    "name": "Vitamix A3500 Ascent Series Blender",
+    "description": "Professional-grade blender with 5 program settings, variable speed, wireless connectivity, self-detect containers, 64oz.",
+    "price": 649.95,
+    "image_url": "https://images.unsplash.com/photo-1570222094114-d054a817e56b?w=800",
+    "stock": 12
+  },
+  {
+    "category": "Home & Garden",
+    "name": "Philips Hue White & Color Ambiance Starter Kit",
+    "description": "Smart lighting kit with 4 color bulbs (A19) and Hue Bridge, 16 million colors, voice control, schedules, and routines.",
+    "price": 199.99,
+    "image_url": "https://images.unsplash.com/photo-1558281622-0b9b7c35558e?w=800",
+    "stock": 25
+  },
+  {
+    "category": "Home & Garden",
+    "name": "Weber Genesis II E-310 Gas Grill",
+    "description": "Three-burner liquid propane grill with 513 sq in cooking area, porcelain-enameled cast iron grates, GS4 grilling system.",
+    "price": 799.99,
+    "image_url": "https://images.unsplash.com/photo-1555348337-9bce70523785?w=800",
+    "stock": 8
+  },
+  {
+    "category": "Home & Garden",
+    "name": "Roomba j7+ Robot Vacuum",
+    "description": "Self-emptying robot vacuum with PrecisionVision Navigation, avoids cords/pet waste, smart mapping, 60-day debris bag.",
+    "price": 799.99,
+    "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+    "stock": 18
+  },
+  {
+    "category": "Home & Garden",
+    "name": "KitchenAid Artisan Stand Mixer",
+    "description": "5-quart tilt-head stand mixer with 10 speeds, 59 touchpoints, 10+ attachments available, iconic design in multiple colors.",
+    "price": 459.99,
+    "image_url": "https://images.unsplash.com/photo-1603925008507-05d4f8a4c3e0?w=800",
+    "stock": 22
+  },
+  {
+    "category": "Home & Garden",
+    "name": "Caspar Mattress Queen",
+    "description": "Hybrid memory foam and spring mattress, zoned support, breathable cover, 100-night trial, 10-year warranty.",
+    "price": 1095.00,
+    "image_url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800",
+    "stock": 10
+  },
+  {
+    "category": "Sports & Outdoors",
+    "name": "Peloton Bike+",
+    "description": "Connected fitness bike with 23.8\" rotating HD touchscreen, auto-follow resistance, Apple GymKit, 2.2-channel speaker system.",
+    "price": 2495.00,
+    "image_url": "https://images.unsplash.com/photo-1571008887538-b36bb32f4571?w=800",
+    "stock": 5
+  },
+  {
+    "category": "Sports & Outdoors",
+    "name": "Garmin Forerunner 965",
+    "description": "Triathlon GPS watch with AMOLED display, multi-band GNSS, 23-day battery, training readiness, maps, and music storage.",
+    "price": 599.99,
+    "image_url": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=800",
+    "stock": 20
+  },
+  {
+    "category": "Sports & Outdoors",
+    "name": "Yeti Tundra 65 Cooler",
+    "description": "Rotomolded cooler with 3\" PermaFrost insulation, T-Rex lid latches, Bearfoot non-slip feet, holds 42 cans + ice.",
+    "price": 350.00,
+    "image_url": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800",
+    "stock": 15
+  },
+  {
+    "category": "Sports & Outdoors",
+    "name": "Manduka PRO Yoga Mat",
+    "description": "Professional 6mm thick yoga mat with closed-cell surface, lifetime guarantee, non-slip, PVC free, 71\" x 26\".",
+    "price": 130.00,
+    "image_url": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=800",
+    "stock": 40
+  },
+  {
+    "category": "Sports & Outdoors",
+    "name": "Hydro Flask 32oz Wide Mouth",
+    "description": "Insulated stainless steel water bottle, TempShield double wall vacuum insulation, keeps cold 24hrs/hot 12hrs, BPA-free.",
+    "price": 44.95,
+    "image_url": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800",
+    "stock": 100
+  },
+  {
+    "category": "Sports & Outdoors",
+    "name": "The North Face Base Camp Duffel",
+    "description": "Expedition duffel bag with 900D polyester, water-resistant, multiple carry options, compression straps, 150L capacity.",
+    "price": 229.99,
+    "image_url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800",
+    "stock": 25
+  },
+  {
+    "category": "Sports & Outdoors",
+    "name": "Bowflex SelectTech 552 Dumbbells",
+    "description": "Adjustable dumbbells (5-52.5 lbs each), dial system, replaces 15 sets, compact design, includes 1-year JRNY membership.",
+    "price": 379.99,
+    "image_url": "https://images.unsplash.com/photo-1584735935682-2f2b69d39650?w=800",
+    "stock": 12
+  },
+  {
+    "category": "Sports & Outdoors",
+    "name": "Osprey Atmos AG 65 Backpack",
+    "description": "Anti-gravity suspension backpack, 65L capacity, adjustable torso fit, integrated raincover, multiple access points.",
+    "price": 280.00,
+    "image_url": "https://images.unsplash.com/photo-1523444135819-7d5a3b5b3b5b?w=800",
+    "stock": 18
+  },
+  {
+    "category": "Sports & Outdoors",
+    "name": "Titleist Pro V1 Golf Balls (12)",
+    "description": "Premium golf balls with high flight, low long game spin, very soft feel, Drop-and-Stop greenside control.",
+    "price": 54.99,
+    "image_url": "https://images.unsplash.com/photo-1587178486056-73d5f9e1c3e3?w=800",
+    "stock": 50
+  },
+  {
+    "category": "Sports & Outdoors",
+    "name": "Black Diamond Spot 400 Headlamp",
+    "description": "400-lumen headlamp with PowerTap technology, multiple modes, IPX8 waterproof, 200m max beam distance, 200hr battery.",
+    "price": 49.95,
+    "image_url": "https://images.unsplash.com/photo-1555615966-cb47e9b5d8d6?w=800",
+    "stock": 60
+  },
+  {
+    "category": "Beauty & Personal Care",
+    "name": "Dyson Airwrap Multi-Styler",
+    "description": "Hair styling tool with Coanda effect, multiple attachments for curl/wave/smooth/dry, intelligent heat control, no extreme heat.",
+    "price": 599.99,
+    "image_url": "https://images.unsplash.com/photo-1595392856674-f85c1c6b4c2c?w=800",
+    "stock": 15
+  },
+  {
+    "category": "Beauty & Personal Care",
+    "name": "La Mer Crème de la Mer Moisturizer",
+    "description": "Iconic luxury moisturizer with Miracle Broth, soothes and hydrates, improves skin texture and radiance, 60ml.",
+    "price": 345.00,
+    "image_url": "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800",
+    "stock": 10
+  },
+  {
+    "category": "Beauty & Personal Care",
+    "name": "Olaplex No. 3 Hair Perfector",
+    "description": "At-home bond-building treatment, repairs damaged hair, strengthens and protects, sulfate-free, paraben-free, 100ml.",
+    "price": 30.00,
+    "image_url": "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?w=800",
+    "stock": 80
+  },
+  {
+    "category": "Beauty & Personal Care",
+    "name": "Supergoop! Unseen Sunscreen SPF 40",
+    "description": "Invisible, weightless sunscreen with broad spectrum SPF 40, doubles as makeup primer, reef-safe, 50ml.",
+    "price": 34.00,
+    "image_url": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=800",
+    "stock": 90
+  },
+  {
+    "category": "Beauty & Personal Care",
+    "name": "Tatcha The Water Cream",
+    "description": "Oil-free moisturizer with Japanese wild rose, leopard lily, and hadasei-3 complex, poreless finish, 50ml.",
+    "price": 69.00,
+    "image_url": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800",
+    "stock": 35
+  },
+  {
+    "category": "Beauty & Personal Care",
+    "name": "Foreo Luna 4 Facial Cleansing Brush",
+    "description": "Silicone facial brush with T-Sonic pulsations, 16 intensities, app-connected, firming massage, 2-hour charge lasts 600 uses.",
+    "price": 219.00,
+    "image_url": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800",
+    "stock": 20
+  },
+  {
+    "category": "Books & Media",
+    "name": "Atomic Habits by James Clear",
+    "description": "Bestselling self-help book on building good habits and breaking bad ones, practical strategies for behavior change.",
+    "price": 18.99,
+    "image_url": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=800",
+    "stock": 100
+  },
+  {
+    "category": "Books & Media",
+    "name": "Kindle Paperwhite (16GB)",
+    "description": "Waterproof e-reader with 6.8\" 300ppi glare-free display, adjustable warm light, 10-week battery, 16GB storage.",
+    "price": 159.99,
+    "image_url": "https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?w=800",
+    "stock": 25
+  },
+  {
+    "category": "Books & Media",
+    "name": "Sony PlayStation 5 Console",
+    "description": "Next-gen gaming console with ultra-high speed SSD, ray tracing, 4K/120fps, 3D audio, DualSense controller.",
+    "price": 499.99,
+    "image_url": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=800",
+    "stock": 10
+  },
+  {
+    "category": "Books & Media",
+    "name": "The Legend of Zelda: Tears of the Kingdom",
+    "description": "Nintendo Switch exclusive open-world adventure game, sequel to Breath of the Wild, vast exploration and creativity.",
+    "price": 69.99,
+    "image_url": "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=800",
+    "stock": 30
+  },
+  {
+    "category": "Books & Media",
+    "name": "Educated by Tara Westover",
+    "description": "Memoir about a woman who grows up in a survivalist family in Idaho and goes on to earn a PhD from Cambridge.",
+    "price": 16.99,
+    "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=800",
+    "stock": 50
+  },
+  {
+    "category": "Toys & Games",
+    "name": "LEGO Star Wars Millennium Falcon",
+    "description": "Ultimate Collector Series 7541-piece set, detailed interior, rotating turret, radar dish, minifigures included, ages 18+.",
+    "price": 849.99,
+    "image_url": "https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=800",
+    "stock": 5
+  },
+  {
+    "category": "Toys & Games",
+    "name": "Melissa & Doug Wooden Building Blocks",
+    "description": "100-piece solid wood building blocks set in 4 colors and 9 shapes, promotes creativity and motor skills, ages 3+.",
+    "price": 39.99,
+    "image_url": "https://images.unsplash.com/photo-1587654780291-39c9404c7110?w=800",
+    "stock": 40
+  },
+  {
+    "category": "Toys & Games",
+    "name": "Nerf Elite 2.0 Commander RD-6 Blaster",
+    "description": "Motorized dart blaster with rotating 6-dart drum, includes 12 darts, tactical rail and barrel attachment points, ages 8+.",
+    "price": 29.99,
+    "image_url": "https://images.unsplash.com/photo-1591991731833-b4807cf7ef94?w=800",
+    "stock": 60
+  },
+  {
+    "category": "Automotive",
+    "name": "WeatherTech FloorLiner Set",
+    "description": "Custom-fit laser-measured floor liners, high-density tri-extruded material, retains fluids, easy to clean, lifetime warranty.",
+    "price": 199.99,
+    "image_url": "https://images.unsplash.com/photo-1617814076367-b759c7d7e3f5?w=800",
+    "stock": 25
+  },
+  {
+    "category": "Automotive",
+    "name": "Anker Roav Jump Starter Pro",
+    "description": "Portable car jump starter with 2000A peak current, 20000mAh power bank, USB-C PD, LED flashlight, 12V/24V vehicles.",
+    "price": 129.99,
+    "image_url": "https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=800",
+    "stock": 30
+  },
+  {
+    "category": "Automotive",
+    "name": "Chemical Guys Complete Car Care Kit",
+    "description": "16-piece detailing kit with wash, wax, interior cleaner, tire shine, glass cleaner, microfiber towels, foam cannon.",
+    "price": 149.99,
+    "image_url": "https://images.unsplash.com/photo-1617814076367-b759c7d7e3f5?w=800",
+    "stock": 20
+  },
+  {
+    "category": "Health & Wellness",
+    "name": "Theragun PRO Percussive Therapy Device",
+    "description": "Professional-grade massage gun with 60lb force, 5 speeds, OLED screen, 6 attachments, 2 swappable batteries, 150min runtime.",
+    "price": 599.99,
+    "image_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800",
+    "stock": 10
+  },
+  {
+    "category": "Health & Wellness",
+    "name": "Oura Ring Gen3 Heritage",
+    "description": "Smart ring tracking sleep, activity, readiness, temperature trends, 7-day battery, water resistant, no subscription required.",
+    "price": 299.00,
+    "image_url": "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=800",
+    "stock": 25
+  },
+  {
+    "category": "Health & Wellness",
+    "name": "AG1 by Athletic Greens",
+    "description": "Daily nutritional supplement with 75 vitamins, minerals, whole-food sourced ingredients, probiotics, adaptogens, 30 servings.",
+    "price": 99.00,
+    "image_url": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=800",
+    "stock": 40
+  },
+  {
+    "category": "Pet Supplies",
+    "name": "Furbo Dog Camera",
+    "description": "Interactive pet camera with 1080p video, night vision, bark alerts, treat tossing, 2-way audio, cloud recording, Alexa compatible.",
+    "price": 210.00,
+    "image_url": "https://images.unsplash.com/photo-1583511655826-9d8e1e7a5c2d?w=800",
+    "stock": 15
+  },
+  {
+    "category": "Pet Supplies",
+    "name": "Petkit Pura Max Self-Cleaning Litter Box",
+    "description": "Automatic litter box with xSecure safety, app control, waste drawer, odor removal, multi-cat recognition, 7L capacity.",
+    "price": 599.99,
+    "image_url": "https://images.unsplash.com/photo-1583511655826-9d8e1e7a5c2d?w=800",
+    "stock": 8
+  },
+  {
+    "category": "Office & Stationery",
+    "name": "Lamy 2000 Fountain Pen",
+    "description": "Iconic Bauhaus design fountain pen, makrolon and stainless steel, 14k gold nib, piston filler, made in Germany.",
+    "price": 195.00,
+    "image_url": "https://images.unsplash.com/photo-1584708204890-4e8b9b5a9f4c?w=800",
+    "stock": 20
+  },
+  {
+    "category": "Office & Stationery",
+    "name": "Moleskine Classic Notebook Large",
+    "description": "Hard cover ruled notebook, 240 acid-free pages, expandable inner pocket, elastic closure, ribbon bookmark, 5x8.25 inches.",
+    "price": 24.95,
+    "image_url": "https://images.unsplash.com/photo-1531346878377-a5be20888e5f?w=800",
+    "stock": 100
+  },
+  {
+    "category": "Food & Beverages",
+    "name": "Nespresso Vertuo Next Coffee Machine",
+    "description": "Centrifusion brewing technology, 5 cup sizes, Bluetooth connectivity, automatic capsule recognition, 54oz water tank.",
+    "price": 179.99,
+    "image_url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800",
+    "stock": 20
+  },
+  {
+    "category": "Food & Beverages",
+    "name": "Instant Pot Pro 10-in-1 Pressure Cooker",
+    "description": "10-in-1 multi-cooker with pressure cook, slow cook, sauté, steam, sous vide, sterilize, 8-quart, app with 800+ recipes.",
+    "price": 149.99,
+    "image_url": "https://images.unsplash.com/photo-1584860580871-f10b3b5d29e0?w=800",
+    "stock": 25
+  }
+]
